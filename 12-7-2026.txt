@@ -1,0 +1,9 @@
+Linux Journey Notes 12/7/2026
+
+1. Touch is used to create empty files and manage timestamps
+2. if the file does not exist, it creates an empty filed [touch mybigfile]
+3. you can create multiple files by listing each name after touch
+4. using touch in a existing file, updates its timestamp and modification time by the current of which touch is executed
+5. using -a changes timestamp and using -m changes modification time only
+6. using -r and giving [file1] [file2] changes 2nd  file to first files time stamp
+7. using -c avoids to create a new file, just updates if it exists

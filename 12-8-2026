@@ -1,0 +1,16 @@
+Linux Journey Notes 12/8/2026
+
+1. file checks what the inside of a file is or what it is, since names can be misleading
+2. you can check multiple files by using file [name] [name] ....
+3. using file -i [name] prints a MIME-style info, including a media type and if available, a character set.
+4. -b uses brief mode and omits the name of the file from the output
+5. -L follows symbolic links and classifies targets
+6. -z examines the contents of a compressed file
+7. cat displays a file directly in the terminal
+8. when no input is given, cat reads standard input
+9. cat > [file name] puts you in a mini nano note pad, and when done, just press ctrl d to save it and return to the console
+10. -n numbers all output lines, starting from 1
+11. -b number only non-empty output lines
+12. -s squeezes multiple blank lines into one blank line
+13. -A shows nonprinting characters, tabsm and line endings
+
